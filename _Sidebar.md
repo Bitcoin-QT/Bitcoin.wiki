@@ -1,1 +1,1 @@
-![https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/logo.png](uvhw)
+[![C/C++ CI](https://github.com/Bitcoin-QT/Bitcoin/actions/workflows/c-cpp.yml/badge.svg?branch=main&event=check_run)](https://github.com/Bitcoin-QT/Bitcoin/actions/workflows/c-cpp.yml)
